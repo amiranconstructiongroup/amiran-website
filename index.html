@@ -1,102 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AMIRAN Construction Company — Building the future with confidence.">
-  <meta name="theme-color" content="#101c2c">
-  <title>AMIRAN Construction Company</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="AMIRAN home">
-      <span class="brand-mark">A</span>
-      <span class="brand-copy"><strong>AMIRAN</strong><small data-en="CONSTRUCTION COMPANY" data-fa="شرکت ساختمانی امیران">CONSTRUCTION COMPANY</small></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-    <nav id="nav">
-      <a href="#home" data-en="Home" data-fa="صفحه اصلی">Home</a>
-      <a href="#about" data-en="About" data-fa="درباره ما">About</a>
-      <a href="#services" data-en="Services" data-fa="خدمات">Services</a>
-      <a href="#projects" data-en="Projects" data-fa="پروژه‌ها">Projects</a>
-      <a href="#contact" data-en="Contact" data-fa="تماس با ما">Contact</a>
-      <button class="language-btn" id="languageToggle">دری</button>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-overlay"></div>
-      <div class="hero-content">
-        <p class="eyebrow" data-en="ENGINEERING • CONSTRUCTION • DEVELOPMENT" data-fa="انجنیری • ساختمان • توسعه">ENGINEERING • CONSTRUCTION • DEVELOPMENT</p>
-        <h1 data-en="BUILDING THE FUTURE<br>WITH CONFIDENCE." data-fa="ساختن آینده<br>با اعتماد و اطمینان">BUILDING THE FUTURE<br>WITH CONFIDENCE.</h1>
-        <p class="hero-text" data-en="We aim to deliver dependable construction and engineering solutions with quality, integrity and a commitment to lasting value." data-fa="ما متعهد به ارائه راه‌حل‌های قابل اعتماد ساختمانی و انجنیری با کیفیت، صداقت و ارزش پایدار هستیم.">We aim to deliver dependable construction and engineering solutions with quality, integrity and a commitment to lasting value.</p>
-        <a class="button button-gold" href="#contact" data-en="CONTACT OUR TEAM" data-fa="تماس با تیم ما">CONTACT OUR TEAM</a>
-      </div>
-      <div class="hero-note"><span></span><span data-en="QUALITY • TRUST • PROGRESS" data-fa="کیفیت • اعتماد • پیشرفت">QUALITY • TRUST • PROGRESS</span></div>
-    </section>
-
-    <section class="intro section" id="about">
-      <div class="section-kicker" data-en="WHO WE ARE" data-fa="ما که هستیم">WHO WE ARE</div>
-      <div class="intro-grid">
-        <h2 data-en="A strong foundation<br>for a better future." data-fa="بنیادی استوار<br>برای آینده‌ای بهتر">A strong foundation<br>for a better future.</h2>
-        <div>
-          <p data-en="AMIRAN Construction Company is an emerging construction and engineering company. Our goal is to contribute to quality infrastructure and responsible development through professional planning, careful execution and dependable service." data-fa="شرکت ساختمانی امیران یک شرکت نوپا در بخش ساختمان و انجنیری است. هدف ما سهم‌گیری در ایجاد زیربناهای باکیفیت و توسعه مسئولانه از طریق برنامه‌ریزی مسلکی، اجرای دقیق و خدمات قابل اعتماد می‌باشد.">AMIRAN Construction Company is an emerging construction and engineering company. Our goal is to contribute to quality infrastructure and responsible development through professional planning, careful execution and dependable service.</p>
-          <p class="note" data-en="Company profile text can be updated when your registration and project details are finalized." data-fa="متن معرفی شرکت پس از نهایی‌شدن معلومات ثبت و پروژه‌ها قابل تکمیل است.">Company profile text can be updated when your registration and project details are finalized.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="services section" id="services">
-      <div class="section-kicker" data-en="WHAT WE DO" data-fa="فعالیت‌های ما">WHAT WE DO</div>
-      <div class="section-heading">
-        <h2 data-en="Our Services" data-fa="خدمات ما">Our Services</h2>
-        <p data-en="Practical solutions. Professional standards." data-fa="راه‌حل‌های عملی؛ معیارهای مسلکی.">Practical solutions. Professional standards.</p>
-      </div>
-      <div class="service-grid">
-        <article class="service-card"><span class="service-number">01</span><div class="service-icon">▥</div><h3 data-en="Building Construction" data-fa="ساختمان‌سازی">Building Construction</h3><p data-en="Residential, commercial and general building works." data-fa="ساختمان‌های مسکونی، تجارتی و کارهای عمومی ساختمانی.">Residential, commercial and general building works.</p></article>
-        <article class="service-card"><span class="service-number">02</span><div class="service-icon">⌁</div><h3 data-en="Road &amp; Infrastructure" data-fa="سرک‌سازی و زیربنا">Road &amp; Infrastructure</h3><p data-en="Infrastructure development and road construction services." data-fa="خدمات توسعه زیربنا و اعمار سرک‌ها.">Infrastructure development and road construction services.</p></article>
-        <article class="service-card"><span class="service-number">03</span><div class="service-icon">⌖</div><h3 data-en="Surveying &amp; GIS" data-fa="سروی و سیستم معلومات جغرافیایی">Surveying &amp; GIS</h3><p data-en="Surveying, mapping and geographic information support." data-fa="سروی، نقشه‌برداری و خدمات سیستم معلومات جغرافیایی.">Surveying, mapping and geographic information support.</p></article>
-        <article class="service-card"><span class="service-number">04</span><div class="service-icon">◫</div><h3 data-en="Engineering Consultancy" data-fa="مشوره‌های انجنیری">Engineering Consultancy</h3><p data-en="Planning, technical support and project coordination." data-fa="برنامه‌ریزی، پشتیبانی تخنیکی و هماهنگی پروژه‌ها.">Planning, technical support and project coordination.</p></article>
-      </div>
-      <p class="note service-note" data-en="Please confirm that each listed service matches your company's licensed scope before publishing." data-fa="پیش از نشر، مطمئن شوید که هر خدمت با ساحه فعالیت جواز شرکت مطابقت دارد.">Please confirm that each listed service matches your company's licensed scope before publishing.</p>
-    </section>
-
-    <section class="projects section" id="projects">
-      <div class="section-kicker" data-en="OUR WORK" data-fa="کارهای ما">OUR WORK</div>
-      <div class="section-heading">
-        <h2 data-en="Selected Projects" data-fa="پروژه‌های منتخب">Selected Projects</h2>
-        <p data-en="A place to showcase your completed and ongoing work." data-fa="بخشی برای نمایش پروژه‌های تکمیل‌شده و جاری شرکت شما.">A place to showcase your completed and ongoing work.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card project-one"><div><span data-en="PROJECT 01" data-fa="پروژه ۰۱">PROJECT 01</span><h3 data-en="Building Projects" data-fa="پروژه‌های ساختمانی">Building Projects</h3><p data-en="Add project location, year and photos." data-fa="موقعیت، سال و تصاویر پروژه را اضافه کنید.">Add project location, year and photos.</p></div></article>
-        <article class="project-card project-two"><div><span data-en="PROJECT 02" data-fa="پروژه ۰۲">PROJECT 02</span><h3 data-en="Road &amp; Infrastructure" data-fa="سرک و زیربنا">Road &amp; Infrastructure</h3><p data-en="Add project location, year and photos." data-fa="موقعیت، سال و تصاویر پروژه را اضافه کنید.">Add project location, year and photos.</p></div></article>
-        <article class="project-card project-three"><div><span data-en="PROJECT 03" data-fa="پروژه ۰۳">PROJECT 03</span><h3 data-en="Surveying &amp; Mapping" data-fa="سروی و نقشه‌برداری">Surveying &amp; Mapping</h3><p data-en="Add project location, year and photos." data-fa="موقعیت، سال و تصاویر پروژه را اضافه کنید.">Add project location, year and photos.</p></div></article>
-      </div>
-      <p class="note" data-en="These are sample project categories, not claims of completed work. Replace them with real projects and approved photos." data-fa="این‌ها نمونه دسته‌بندی پروژه‌ها هستند، نه ادعای انجام پروژه. آن‌ها را با پروژه‌های واقعی و تصاویر تأییدشده جایگزین کنید.">These are sample project categories, not claims of completed work. Replace them with real projects and approved photos.</p>
-    </section>
-
-    <section class="cta">
-      <div><p class="eyebrow" data-en="LET'S BUILD SOMETHING THAT LASTS" data-fa="بیایید چیزی ماندگار بسازیم">LET'S BUILD SOMETHING THAT LASTS</p><h2 data-en="Have a project in mind?" data-fa="برای پروژه‌تان برنامه دارید؟">Have a project in mind?</h2></div>
-      <a class="button button-outline" href="#contact" data-en="GET IN TOUCH" data-fa="با ما تماس بگیرید">GET IN TOUCH</a>
-    </section>
-
-    <section class="contact section" id="contact">
-      <div class="section-kicker" data-en="CONTACT" data-fa="تماس">CONTACT</div>
-      <div class="contact-grid">
-        <div><h2 data-en="Let's talk<br>about your project." data-fa="درباره پروژه‌تان<br>گفت‌وگو کنیم.">Let's talk<br>about your project.</h2><p data-en="Contact our team to discuss your construction and engineering needs." data-fa="برای صحبت درباره نیازهای ساختمانی و انجنیری خود با تیم ما تماس بگیرید.">Contact our team to discuss your construction and engineering needs.</p></div>
-        <div class="contact-details">
-          <div><small data-en="EMAIL" data-fa="ایمیل">EMAIL</small><a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></div>
-          <div><small data-en="PHONE" data-fa="شماره تماس">PHONE</small><a href="tel:+93000000000">+93 XX XXX XXXX</a></div>
-          <div><small data-en="LOCATION" data-fa="موقعیت">LOCATION</small><span data-en="Afghanistan — update city and office address" data-fa="افغانستان — شهر و آدرس دفتر را اضافه کنید">Afghanistan — update city and office address</span></div>
-        </div>
-      </div>
-      <p class="note" data-en="Replace the sample email, phone number and address with official company contact details before publishing." data-fa="پیش از نشر، ایمیل، شماره تماس و آدرس نمونه را با معلومات رسمی شرکت جایگزین کنید.">Replace the sample email, phone number and address with official company contact details before publishing.</p>
-    </section>
-  </main>
-
-  <footer><a class="footer-brand" href="#home">AMIRAN</a><span data-en="CONSTRUCTION COMPANY" data-fa="شرکت ساختمانی امیران">CONSTRUCTION COMPANY</span><small>© <span id="year"></span> AMIRAN. <span data-en="All rights reserved." data-fa="تمام حقوق محفوظ است.">All rights reserved.</span></small></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AMIRAN Construction Company"><title>AMIRAN Construction Company</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap');
+:root{--navy:#101c2c;--gold:#c9a45c;--cream:#f4f1ea}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:#17202b}a{text-decoration:none;color:inherit}.head{background:var(--navy);color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}.brand{font-weight:800;letter-spacing:4px;font-size:20px}.brand span{color:var(--gold)}nav{display:flex;gap:22px;align-items:center;font-size:12px}button{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:8px 12px}.hero{padding:110px 9%;color:white;min-height:560px;background:linear-gradient(90deg,#0b1524ed,#0b152477),url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80') center/cover}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:11px;font-weight:bold}h1{font-size:clamp(40px,7vw,76px);line-height:1.05;margin:25px 0}.hero p{max-width:570px;color:#d8dfe7}.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:14px 22px;font-size:11px;font-weight:bold;letter-spacing:1px;margin-top:18px}.section{padding:80px 9%}.kicker{color:var(--gold);letter-spacing:3px;font-size:11px;font-weight:bold}.about,.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:8%;margin-top:20px}h2{font-size:clamp(30px,4vw,46px);line-height:1.15;color:var(--navy)}.muted{color:#687482}.services{background:var(--cream)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}.card{background:white;padding:24px;min-height:190px;border-bottom:3px solid var(--gold)}.card b{color:var(--gold);font-size:25px}.card h3{color:var(--navy);font-size:17px}.card p{font-size:13px;color:#687482}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}.project{height:260px;background-size:cover;background-position:center;display:flex;align-items:end;color:white;padding:20px;position:relative}.project:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#071321e8)}.project div{position:relative}.project small{color:var(--gold)}.cta{background:var(--navy);color:white;padding:55px 9%;display:flex;align-items:center;justify-content:space-between}.cta h2{color:white}footer{background:#09121e;color:#b9c2cc;padding:28px 9%;font-size:12px}.contactgrid a{display:block;margin:12px 0;color:var(--navy);overflow-wrap:anywhere}.note{font-size:11px;color:#8b9299;margin-top:20px}body.fa{direction:rtl;font-family:'Noto Naskh Arabic',serif}body.fa nav{letter-spacing:0}body.fa .eyebrow,body.fa .kicker{letter-spacing:0}body.fa .about,body.fa .contactgrid{direction:rtl}
+@media(max-width:760px){.head{padding:15px 5%;align-items:flex-start;gap:12px;flex-wrap:wrap}nav{width:100%;justify-content:space-between;gap:8px;flex-wrap:wrap}.hero{padding:85px 7%;min-height:510px}.section{padding:60px 7%}.about,.contactgrid{grid-template-columns:1fr;gap:10px}.cards{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr}.project{height:220px}.cta{padding:40px 7%;display:block}.cta .btn{margin-top:0}}@media(max-width:390px){.cards{grid-template-columns:1fr}nav{font-size:11px}}
+</style></head><body>
+<header class="head"><a class="brand" href="#home"><span>◆</span> AMIRAN</a><nav><a href="#home" data-en="Home" data-fa="خانه">Home</a><a href="#about" data-en="About" data-fa="درباره ما">About</a><a href="#services" data-en="Services" data-fa="خدمات">Services</a><a href="#projects" data-en="Projects" data-fa="پروژه‌ها">Projects</a><a href="#contact" data-en="Contact" data-fa="تماس">Contact</a><button id="lang">دری</button></nav></header>
+<main><section class="hero" id="home"><div class="eyebrow" data-en="ENGINEERING • CONSTRUCTION • DEVELOPMENT" data-fa="انجنیری • ساختمان • توسعه">ENGINEERING • CONSTRUCTION • DEVELOPMENT</div><h1 data-en="BUILDING THE FUTURE<br>WITH CONFIDENCE." data-fa="ساختن آینده<br>با اعتماد و اطمینان">BUILDING THE FUTURE<br>WITH CONFIDENCE.</h1><p data-en="Dependable construction and engineering solutions, built on quality, integrity and lasting value." data-fa="راه‌حل‌های قابل اعتماد ساختمانی و انجنیری بر بنیاد کیفیت، صداقت و ارزش پایدار.">Dependable construction and engineering solutions, built on quality, integrity and lasting value.</p><a class="btn" href="#contact" data-en="CONTACT OUR TEAM" data-fa="تماس با تیم ما">CONTACT OUR TEAM</a></section>
+<section class="section" id="about"><div class="kicker" data-en="WHO WE ARE" data-fa="ما که هستیم">WHO WE ARE</div><div class="about"><h2 data-en="A strong foundation for a better future." data-fa="بنیادی استوار برای آینده‌ای بهتر">A strong foundation for a better future.</h2><div><p data-en="AMIRAN Construction Company is an emerging construction and engineering company. Our goal is to contribute to quality infrastructure and responsible development through professional planning, careful execution and dependable service." data-fa="شرکت ساختمانی امیران یک شرکت نوپا در بخش ساختمان و انجنیری است. هدف ما سهم‌گیری در ایجاد زیربناهای باکیفیت و توسعه مسئولانه از طریق برنامه‌ریزی مسلکی، اجرای دقیق و خدمات قابل اعتماد می‌باشد.">AMIRAN Construction Company is an emerging construction and engineering company. Our goal is to contribute to quality infrastructure and responsible development through professional planning, careful execution and dependable service.</p><p class="note" data-en="Update this introduction with your verified company profile." data-fa="این معرفی را با معلومات تأییدشده شرکت تکمیل کنید.">Update this introduction with your verified company profile.</p></div></div></section>
+<section class="section services" id="services"><div class="kicker" data-en="WHAT WE DO" data-fa="فعالیت‌های ما">WHAT WE DO</div><h2 data-en="Our Services" data-fa="خدمات ما">Our Services</h2><div class="cards"><article class="card"><b>01</b><h3 data-en="Building Construction" data-fa="ساختمان‌سازی">Building Construction</h3><p data-en="Residential, commercial and general building works." data-fa="ساختمان‌های مسکونی، تجارتی و کارهای عمومی ساختمانی.">Residential, commercial and general building works.</p></article><article class="card"><b>02</b><h3 data-en="Road &amp; Infrastructure" data-fa="سرک‌سازی و زیربنا">Road &amp; Infrastructure</h3><p data-en="Infrastructure development and road construction." data-fa="توسعه زیربنا و اعمار سرک‌ها.">Infrastructure development and road construction.</p></article><article class="card"><b>03</b><h3 data-en="Surveying &amp; GIS" data-fa="سروی و GIS">Surveying &amp; GIS</h3><p data-en="Surveying, mapping and geographic information support." data-fa="سروی، نقشه‌برداری و خدمات معلومات جغرافیایی.">Surveying, mapping and geographic information support.</p></article><article class="card"><b>04</b><h3 data-en="Engineering Consultancy" data-fa="مشوره‌های انجنیری">Engineering Consultancy</h3><p data-en="Planning, technical support and project coordination." data-fa="برنامه‌ریزی، پشتیبانی تخنیکی و هماهنگی پروژه‌ها.">Planning, technical support and project coordination.</p></article></div><p class="note" data-en="Confirm that all services match your company's licensed scope." data-fa="مطمئن شوید که خدمات با ساحه فعالیت جواز شرکت مطابقت دارد.">Confirm that all services match your company's licensed scope.</p></section>
+<section class="section" id="projects"><div class="kicker" data-en="OUR WORK" data-fa="کارهای ما">OUR WORK</div><h2 data-en="Selected Projects" data-fa="پروژه‌های منتخب">Selected Projects</h2><div class="projects"><article class="project" style="background-image:url('https://images.unsplash.com/photo-1541976590-713941681591?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"><div><small>PROJECT 01</small><h3 data-en="Building Projects" data-fa="پروژه‌های ساختمانی">Building Projects</h3></div></article><article class="project" style="background-image:url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"><div><small>PROJECT 02</small><h3 data-en="Road &amp; Infrastructure" data-fa="سرک و زیربنا">Road &amp; Infrastructure</h3></div></article><article class="project" style="background-image:url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&amp;fit=crop&amp;w=800&amp;q=80')"><div><small>PROJECT 03</small><h3 data-en="Surveying &amp; Mapping" data-fa="سروی و نقشه‌برداری">Surveying &amp; Mapping</h3></div></article></div><p class="note" data-en="Sample categories only. Replace with real projects and approved photos before publishing." data-fa="این‌ها فقط نمونه دسته‌بندی هستند. پیش از نشر، پروژه‌های واقعی و تصاویر تأییدشده را اضافه کنید.">Sample categories only. Replace with real projects and approved photos before publishing.</p></section>
+<section class="cta"><div><div class="eyebrow" data-en="LET'S BUILD SOMETHING THAT LASTS" data-fa="بیایید چیزی ماندگار بسازیم">LET'S BUILD SOMETHING THAT LASTS</div><h2 data-en="Have a project in mind?" data-fa="برای پروژه‌تان برنامه دارید؟">Have a project in mind?</h2></div><a class="btn" href="#contact" data-en="GET IN TOUCH" data-fa="با ما تماس بگیرید">GET IN TOUCH</a></section>
+<section class="section" id="contact"><div class="kicker" data-en="CONTACT" data-fa="تماس">CONTACT</div><div class="contactgrid"><div><h2 data-en="Let's talk about your project." data-fa="درباره پروژه‌تان گفت‌وگو کنیم.">Let's talk about your project.</h2><p class="muted" data-en="Contact our team to discuss your construction and engineering needs." data-fa="برای صحبت درباره نیازهای ساختمانی و انجنیری خود با تیم ما تماس بگیرید.">Contact our team to discuss your construction and engineering needs.</p></div><div><b>EMAIL</b><a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a><b>PHONE</b><a href="tel:+93000000000">+93 XX XXX XXXX</a><b>LOCATION</b><p data-en="Afghanistan — add your office address" data-fa="افغانستان — آدرس دفتر را اضافه کنید">Afghanistan — add your office address</p></div></div><p class="note" data-en="Replace sample contact details before publishing." data-fa="پیش از نشر، معلومات تماس نمونه را جایگزین کنید.">Replace sample contact details before publishing.</p></section></main>
+<footer>AMIRAN CONSTRUCTION COMPANY · © <span id="year"></span> AMIRAN</footer>
+<script>let current='en';document.getElementById('lang').onclick=()=>{current=current==='en'?'fa':'en';document.documentElement.lang=current;document.body.classList.toggle('fa',current==='fa');document.querySelectorAll('[data-en]').forEach(e=>e.innerHTML=e.dataset[current]);document.getElementById('lang').textContent=current==='en'?'دری':'English';document.title=current==='en'?'AMIRAN Construction Company':'شرکت ساختمانی امیران'};document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
